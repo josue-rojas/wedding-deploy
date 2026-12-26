@@ -7,7 +7,7 @@
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 
         <meta http-equiv="cache-control" content="max-age=0" />
         <meta http-equiv="cache-control" content="no-cache" />
@@ -17,21 +17,21 @@
 
         <style>
             :root {
-                --bg: #faf7f3;
-                --surface: #ffffff;
-                --surface-hover: #f5ede3;
-                --heading: #2c2820;
-                --text: #4a4035;
-                --muted: #8a7d70;
-                --accent: #7a8c5e;
-                --accent-dark: #5e6e47;
-                --border: #e2d9ce;
+                --bg: #eef1f3;
+                --surface: #fbfcfd;
+                --surface-hover: #e3e8ee;
+                --heading: #1f3a6b;
+                --text: #14264a;
+                --muted: #5d6c8a;
+                --accent: #1f3a6b;
+                --accent-dark: #14264a;
+                --border: #c9d1de;
                 --error: #c94a4a;
                 --error-bg: #fdf2f2;
 
-                --font-script: 'Great Vibes', cursive;
-                --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-                --font-sans: 'Lato', system-ui, -apple-system, sans-serif;
+                --font-script: 'Pinyon Script', cursive;
+                --font-display: 'Italiana', serif;
+                --font-sans: 'Cormorant Garamond', Georgia, serif;
             }
 
             * { box-sizing: border-box; }
@@ -42,8 +42,7 @@
                 font-family: var(--font-sans);
                 background-color: var(--bg);
                 color: var(--text);
-                -webkit-font-smoothing: antialiased;
-            }
+                            }
 
             .staticrypt-spinner-container {
                 height: 100%;
@@ -81,9 +80,9 @@
             .staticrypt-form {
                 background: var(--surface);
                 border: 1px solid var(--border);
-                border-radius: 12px;
+                border-radius: 0;
                 padding: 48px 36px;
-                box-shadow: 0 10px 30px rgba(44, 40, 32, 0.05);
+                box-shadow: 0 10px 30px rgba(31, 58, 107, 0.12);
                 text-align: center;
             }
 
@@ -126,7 +125,7 @@
                 border-radius: 6px;
                 padding: 14px 42px 14px 16px;
                 font-family: var(--font-sans);
-                font-size: 0.95rem;
+                font-size: 1.15rem;
                 color: var(--heading);
                 outline: none;
                 transition: border-color 0.2s, box-shadow 0.2s;
@@ -135,7 +134,7 @@
             .staticrypt-form input[type="password"]:focus,
             .staticrypt-form input[type="text"]:focus {
                 border-color: var(--accent);
-                box-shadow: 0 0 0 3px rgba(122, 140, 94, 0.2);
+                box-shadow: 0 0 0 3px rgba(31, 58, 107, 0.2);
             }
 
             /* Error State for Input */
@@ -668,7 +667,7 @@ exports.init = init;
             const templateError = /*[|staticrypt_template_error|]*/""/*[|staticrypt_template_error|]*/,
                 templateToggleAltShow = /*[|staticrypt_toggle_show|]*/""/*[|staticrypt_toggle_show|]*/,
                 templateToggleAltHide = /*[|staticrypt_toggle_hide|]*/""/*[|staticrypt_toggle_hide|]*/,
-                staticryptConfig = {"staticryptEncryptedMsgUniqueVariableName":"12d7a220328958ac138cd4ebdb24de3df6c3163bddc28f402b453dde824a38145807dabd996558a4c530d1c4a28361620fc073285c27405675e58b19fd84dc1985590e5e510c086ceecc54654740b5411ad210fec036727935681fa23af4015cb938ef7c9d83b7da36710e9236bebb4f41f0802642263d322e0337aa69d7e42d4eb2269b53cdc2f2a79d33f6ddcac0cd4d9e8f091903c724496ec9c0796b5372c85919ed6911936e7fcfb49adfd8a55a24e9f5a3b9ed4ab3d97b39f9f65317371becb47b65d8511482436499f6da7e7834e76003572d133d07154717cc98b547c06bee30c80080179179055dce027326ddb194ee1acce14da0d49c4110f279516fece0dbfa4d895473be7b25748dc00ef246143d383cfc438b5120443614772a11384a6b919e849b5c563bc1d87d895195218a09fea7aeb112acc200a5a7b6913ad299ef480a1b19ceee8c9e84b45db53a47430db26dfe9f35f273326781a13aedfad19924146ea4f1073c120b7a1351d147f31c62a9a0afbc61713c4a88f19bf186d5bd2907aa6896b589f5c18668954841d3a429adcb1d607d3268472a456048d13d555fdb1c866596739dccb53b1a34959053a7cde45dfb5cc3acf701c3c9d14c7c69f98bdc74d9ec5d9a378087547e6287e833462269b693599d2b4d5331e2ec21d720454ae8b70ba2e84ada86a9629c518c86281997663c1b71528d37c7b8bec637df998c4b12151652adea1d8fc38a9dd712aa28a3f760b65d7ccc48cf5ef22132ffbe325d59c3e310288b09276ce961f4ea4714177367b8cc36b356a5c8a83f6d8fbd95f746a98dc867fbac2502ef5785f963f9d8361b78066dc6ebd0d8b80fddf0e2e17dcc95cd1f9a75183372cb2aa202969046594476af257ed051cb6c3b0e27fc1647ef2d42ec84ba9e5e0be71db1408572220d71c43ee10f6bc96e681d3671c51edbd76a5437c98b78abdb642c57b34f555bfd63b2b3f6f5466e934a9427bed4d802a7a4190dc483b60e84e828e7998a6e40a2deeb68451faf9388c5741986a4cf724212c9db53fead6409d3b32dab792f858b38ac33f2483a3ef97fad5b7ec338ecdddd5d612357dbb369481860c78bf2b7e0986791522f1381221e6056186e970911a28687ba30e2b1d9874fc6bee4247ffb6c46b10fa9cef3bc213c53090bed5706557ad3c661275a12263528faa6b522552944b2bc00ded4a2f3b67f2f16fd100b656b62580fbd9f21fe2155b28fa37e814505daa4ca50a7","isRememberEnabled":true,"rememberDurationInDays":30,"staticryptSaltUniqueVariableName":"66ba750a806a8c364cc4276e9a46342d"}/*[|staticrypt_config|]*/;
+                staticryptConfig = {"staticryptEncryptedMsgUniqueVariableName":"cd0b8f3400a98420a4ade26cb6bd2bf1fc2aed8c9b8d52077481edd6ea272f3e577a8b3ee512ccc3cabe88480685f186f277051be2c0ece34afae4434626327f383a5dbb5ccc1aff7a5dd5b817fbfd376916237bf186ec970fa49ab6a375eb340cfc1eb724fdebe9a2704eb051063de8739def57f5b6398994e47ddb22bd3d88e0c35a08c28e75573bfd2fc505e3356c08371b22b234c241a84643a521c2e4bf6facd59c254f548c5b26bf39f7a060a7e680218e47a5269eae39a7d3af3cb0ba736ad470cc8f68091c5d2dac36c5258c834621e804296d9746f704bd8d7706ebe9dd3deb9101ae93899757b6b2d4dada0510383e843e36dc8021d0f622ed83ef1b8dab2214018c2e2ecb104b7ec373041a99ba3b936f04bbd431d34f4566756a54eae9f983c03ded9e42ccc44e344a786eaa6473e0febf56fd321191d70dc5bede37f88ea6c284843902371d2bb5f4c6bde346271facac86edf800d854f6537ef366531182b6db30ada973e873626315a573482a73873318e189dc7136deaffa39749f1fe411e0f6a265beb6ac2fda8a05a47bb501e30b14efa56a2a78f019b9c069b1f77deadd833ae43172fbfa415318d719440996e89923cd0f7cdc906d251bfd840da954c69f184100e399071815f5840bba137105b9a37c41572d63220ae06151818f1563270eebfd73fbe1d1c665ee462a81919d2e477fe323bc56cd37072d80b99af64522ae0826831a2b463ad14ba76b8e7622fd2edecada9f8ad8600e8f095bfb0257e79e6852ecdd69bae7ebbd67abb1b7b70f3962279530501ea7438d8ef11f7b8764b1c572ea9acb5ebba47d8700d77075f9366a9233a41534f9ea8ef9cc3f3e1e2eac4780d0fe6f06cc06d17fdec82eb45e96b1d8f6af4b177f8ad370a862a00b485846d9d8332cfa006a5ce8a8e83f8a15279d686734ce89fcd758d895d4ab483ed78d7714d1fb245739dc3fdb675aa7894e5ed85c38e7ef40fbd2c61d2c384d818354a3b031c4db8526a3b874201b29d76502e977152095a188c9cfb53fe94f266f6ecf558e80c71f2fba90e045cbf509bb9640f31a051b680f28f5b3d94a890dc452053d7eb7920cb64d6c3a26b4c774e87b923b190d5d0e0817534be48481ad66a6aaf3c1689cefbac8bf38d8029e186570ec5ec1789f1824843047984a89b7134008dd26f27a8be3ceabcb01b323734b6dd9169f1b9937b330585af2f0bf75e96de599911c817a7032d3b39545b99d85aa6705acc1d865","isRememberEnabled":true,"rememberDurationInDays":30,"staticryptSaltUniqueVariableName":"66ba750a806a8c364cc4276e9a46342d"}/*[|staticrypt_config|]*/;
 
             const templateConfig = {
                 rememberExpirationKey: "staticrypt_expiration",
