@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#1F3A6B"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" fill="#EEF1F3">I&amp;J</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1F3A6B"/><path d="M32 50C14 38 12 24 22 19c5-2 9 1 10 5 1-4 5-7 10-5 10 5 8 19-10 31z" fill="#9FB8E3" transform="translate(-6 -2) scale(.75) translate(8 10)"/><path d="M32 50C14 38 12 24 22 19c5-2 9 1 10 5 1-4 5-7 10-5 10 5 8 19-10 31z" fill="#EEF1F3" transform="translate(14 8) scale(.7) translate(0 0)"/></svg>
